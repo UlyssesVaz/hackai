@@ -1,0 +1,5 @@
+{
+  "name": "FinBeam",
+  "description": "FinBeam is an AI-powered chat application that helps users choose the best credit card for their purchases by analyzing their cards, goals, and real-time context to provide personalized, ranked recommendations.",
+  "requestFramePermissions": []
+}
